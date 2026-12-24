@@ -1,6 +1,8 @@
 # 📈 ML Pipeline for Social Media Engagement Prediction
 
-Predicting social media engagement using exploratory data analysis, feature engineering, and classical machine learning models.
+A machine learning project that classifies social media posts as high or low engagement. It explores a dataset of 12,000 posts, compares three classification models and reports their performance.
+
+The results describe the dataset experiment; they are not a guarantee of future post performance. To reproduce it, open the [Jupyter notebook](NOTEBOOK/SocialMediaEngagementPrediction.ipynb).
 
 ---
 
